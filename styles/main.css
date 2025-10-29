@@ -1,0 +1,294 @@
+/* Reset and Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: peachpuff;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+}
+
+header a {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #000;
+  margin-left: 50px;
+}
+
+header nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+header nav ul li a {
+  font-size: 0.95rem;
+  color: #000;
+  font-weight: 500;
+}
+
+/* Hero Section */
+#hero {
+  background: #8e4d4d;
+  color: #e0e0e0;
+  padding: 4rem 2rem;
+}
+
+#hero .container {
+  max-width: 600px;
+  margin-left: 50px;
+}
+
+#hero h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+#hero h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+#hero p {
+  font-size: 1rem;
+  max-width: 600px;
+}
+
+#hero button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #2ea6c9;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#hero button:hover {
+  background: #2388a5;
+}
+
+/* About Section */
+#about {
+  background: #e0e0e0;
+  padding: 10px 15px;
+}
+
+.about-right {
+  margin: 20px 10px;
+  width: 800px;
+}
+
+.about-left {
+  margin: 20px 10px;
+  width: 100%;
+}
+
+.about-right img {
+  width: 100%;
+}
+#about .container {
+  display: flex;
+  gap: 10px;
+  max-width: 1000px;
+  margin: auto;
+  align-items: center;
+}
+
+#about h2 {
+  font-size: 1.8;
+  margin-bottom: 10px;
+}
+
+#about p {
+  margin-bottom: 10px;
+  width: 80 0px;
+}
+
+#about button {
+  padding: 10px 15px;
+  background: #2ea6c9;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Portfolio Section */
+#portfolio {
+  background: #f8eaea;
+  padding: 10px 15px;
+}
+
+#portfolio .container {
+  max-width: 800px;
+  margin: auto;
+}
+
+#portfolio h2 {
+  margin-bottom: 10px;
+  font-size: 1.8;
+}
+
+.projects {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  background: #fff;
+  padding: 10px;
+  margin: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+}
+
+.projects div:first-child {
+  width: 250px;
+  height: 150px;
+  background: #dcdcdc;
+  border-radius: 10px;
+}
+
+.projects h3 {
+  font-size: 1.2;
+  margin-bottom: 0.5;
+}
+
+.badges {
+  margin: 30px 0;
+}
+
+.badges span {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 0.3rem 0.8rem;
+  background-color: #2ea6c9;
+  border-radius: 5px;
+  font-size: 0.9;
+  font-weight: bold;
+}
+
+.projects a {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: #2ea6c9;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.projects a:hover {
+  background: #2388a5;
+}
+.project-image img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Contact Section */
+#contact {
+  background: #e3e3e3;
+  padding-top: 70px;
+}
+
+.contact-wrapper {
+  background-color: #ffff;
+  padding: 50px 150px;
+  border-top-left-radius: 100px;
+  display: flex;
+}
+
+.contact-info {
+  width: 30%;
+}
+
+.contact-info h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+form {
+  width: 70%;
+  padding: 20px;
+  background-color: teal;
+  border-radius: 15px;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+form label {
+  color: #fff;
+}
+
+form input,
+form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 3px;
+  padding: 10px 7px;
+  border: none;
+  border-radius: 6px;
+}
+
+form button {
+  padding: 12px 50px;
+  border: 2px solid #fff;
+  border-radius: 50px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  width: 100%;
+}
+
+.submit-btn {
+  display: flex;
+  justify-content: right;
+}
+
+form button:hover {
+  background-color: transparent;
+  color: #fff;
+}
